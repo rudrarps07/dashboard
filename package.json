@@ -1,0 +1,12 @@
+{
+  "name": "voyx-mumbai-airport-dashboard",
+  "version": "1.0.0",
+  "description": "Voyx Mumbai Airport Sales & Leaderboard Dashboard",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["voyx", "dashboard", "supabase", "sales"],
+  "author": "",
+  "license": "MIT"
+}
